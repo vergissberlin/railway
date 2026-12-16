@@ -79,6 +79,9 @@
 [submodule "railwayapp-operately"]
 	path = railwayapp-operately
 	url = git@github.com:vergissberlin/railwayapp-operately.git
+[submodule "railwayapp-iot-stack"]
+	path = railwayapp-iot-stack
+	url = git@github.com:vergissberlin/railwayapp-iot-stack.git
 [submodule "railwayapp-lgtm"]
 	path = railwayapp-lgtm
 	url = git@github.com:vergissberlin/railwayapp-lgtm.git

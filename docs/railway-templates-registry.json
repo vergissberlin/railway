@@ -67,6 +67,11 @@
       "color": "22ADF6",
       "logo": "influxdb"
     },
+    "railwayapp-iot-stack": {
+      "label": "IoT Stack",
+      "color": "3C5280",
+      "logo": "eclipsemosquitto"
+    },
     "railwayapp-lgtm": {
       "label": "Grafana LGTM",
       "color": "F46800",
