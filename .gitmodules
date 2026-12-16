@@ -91,3 +91,6 @@
 [submodule "railwayapp-immich"]
 	path = railwayapp-immich
 	url = git@github.com:vergissberlin/railwayapp-immich.git
+[submodule "railwayapp-nextcloud"]
+	path = railwayapp-nextcloud
+	url = git@github.com:vergissberlin/railwayapp-nextcloud.git

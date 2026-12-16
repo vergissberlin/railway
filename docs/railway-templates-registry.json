@@ -107,6 +107,11 @@
       "color": "EA4B71",
       "logo": "n8n"
     },
+    "railwayapp-nextcloud": {
+      "label": "Nextcloud",
+      "color": "0082C9",
+      "logo": "nextcloud"
+    },
     "railwayapp-nodejs": {
       "label": "Node.js",
       "color": "339933",
