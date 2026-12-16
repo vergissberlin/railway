@@ -67,6 +67,11 @@
       "color": "22ADF6",
       "logo": "influxdb"
     },
+    "railwayapp-lgtm": {
+      "label": "Grafana LGTM",
+      "color": "F46800",
+      "logo": "grafana"
+    },
     "railwayapp-mjml": {
       "label": "MJML",
       "color": "F45E43",
