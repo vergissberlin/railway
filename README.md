@@ -26,6 +26,7 @@ Each `railwayapp-*` folder is an independent Git repository included here as a G
 - `railwayapp-grafana`
 - `railwayapp-homeassistant`
 - `railwayapp-influxdb`
+- `railwayapp-lgtm`
 - `railwayapp-mjml`
 - `railwayapp-mongodb`
 - `railwayapp-mqtt`
