@@ -88,3 +88,6 @@
 [submodule "railwayapp-paperless-ngx"]
 	path = railwayapp-paperless-ngx
 	url = git@github.com:vergissberlin/railwayapp-paperless-ngx.git
+[submodule "railwayapp-immich"]
+	path = railwayapp-immich
+	url = git@github.com:vergissberlin/railwayapp-immich.git
