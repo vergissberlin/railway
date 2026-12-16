@@ -127,6 +127,11 @@
       "color": "000000",
       "logo": "outerbase"
     },
+    "railwayapp-paperless-ngx": {
+      "label": "Paperless-ngx",
+      "color": "17541F",
+      "logo": "paperlessngx"
+    },
     "railwayapp-postgresql": {
       "label": "PostgreSQL",
       "color": "4169E1",
