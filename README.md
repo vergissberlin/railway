@@ -34,6 +34,7 @@ Each `railwayapp-*` folder is an independent Git repository included here as a G
 - `railwayapp-mqtt`
 - `railwayapp-mysql`
 - `railwayapp-n8n`
+- `railwayapp-nextcloud`
 - `railwayapp-nodered`
 - `railwayapp-nodejs`
 - `railwayapp-opensearch`
